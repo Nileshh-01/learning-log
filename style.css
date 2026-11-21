@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+@font-face{
+    font-family: "Zasila";
+    src: url(assets/Zaslia-Bz6S4izi.otf) format("opentype");
+}
+
+@font-face{
+    font-family: "Kastemo";
+    src: url(assets/Kastemo-DgeWwuNe.otf) format("opentype");
+}
+
+@font-face{
+    font-family: "Rebequa";
+    src: url(assets/Rebeqa-Medium-ysWdhrNq.ttf) format("opentype");
+}
+
+@layer components{
+    .difficultyButtons{
+        @apply w-20 h-9.5 font-Kastemo rounded-2xl border-[#b7b7b7] border mt-5 pb-1 text-sm
+        hover:bg-white hover:text-black transition-all duration-800 cursor-pointer;
+    }
+}
+
+
+
+@theme{
+    --color-HUD: #191e1ec7;
+    --font-Zasila: "Zasila";
+    --font-Kastemo: "Kastemo";
+    --font-Rebequa: "Rebequa";
+}
+
+
