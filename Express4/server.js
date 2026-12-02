@@ -1,13 +1,18 @@
 import express from "express";
-import { connectDb } from "./db";
-import { user } from "./models/User";
+import { connectDb } from "./db.js";
+import userRoutes from "./routes/userRoutes.js"
+import dotenv from "dotenv";
 
 const app = express();
 
-configDotenv.config()
+dotenv.config()
 
+app.use(express.json())
 connectDb();
 
-app.use("/user",require(""))
+app.get("/",(req,res)=> res.send("Hii homepage"))
+
+
+app.use("/user",userRoutes)
 
 app.listen(process.env.PORT)
